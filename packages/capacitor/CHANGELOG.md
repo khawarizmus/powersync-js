@@ -1,5 +1,14 @@
 # @powersync/capacitor
 
+## 0.10.4
+
+### Patch Changes
+
+- Updated dependencies [880dae2]
+- Updated dependencies [a864a6b]
+  - @powersync/shared-internals@1.6.2
+  - @powersync/web@2.7.3
+
 ## 0.10.3
 
 ### Patch Changes

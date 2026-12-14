@@ -1,5 +1,13 @@
 # @powersync/node
 
+## 1.4.2
+
+### Patch Changes
+
+- Updated dependencies [880dae2]
+- Updated dependencies [a864a6b]
+  - @powersync/shared-internals@1.6.2
+
 ## 1.4.1
 
 ### Patch Changes
